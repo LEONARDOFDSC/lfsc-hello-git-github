@@ -1,2 +1,2 @@
-# lfsc-hello-git-github
-git e github 01
+# lfsc-Hello-Git-Github
+
